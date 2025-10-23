@@ -1,5 +1,7 @@
 # K-Royal
 
+> **[Visit our Website!](https://keelbismark.github.io/K-Royal/)**
+
 **K-Royal** is a cutting-edge language LLM Kelly, developed under the leadership of Keel Bismark from Bismark Studios. This open-source automation tool allows you to automate your Clash Royale gameplay on Windows using an emulated Android phone. The bot uses advanced image recognition, mouse control, and Android emulation to perform a comprehensive range of tasks automatically, letting you focus on strategy while it handles the daily grind.
 
 _Join our [Discord server](https://discord.gg/hDA7Gh4A4y) for support, updates, and community discussions!_
@@ -59,12 +61,12 @@ _Join our [Discord server](https://discord.gg/hDA7Gh4A4y) for support, updates, 
 Having trouble with your emulator? This section provides troubleshooting tips for common issues with all supported emulators.
 
 
-### MEmu Emulator Debugging  
+### MEmu Emulator Debugging
 
 - **Hardware requirements** - MEmu is more hardware intensive, so if you're on a low-end machine try using Google Play Games emulator instead
 - **Black screen or boot issues** - If it's showing a black screen or never fully booting, try adjusting render mode via the ClashBot settings, then start the bot to apply those settings
 - **BIOS requirements** - MEmu REQUIRES your BIOS to have UEFI and Hyper-V enabled!
-  - Enable UEFI: [https://www.youtube.com/watch?v=uAMLGIlFMdI](https://www.youtube.com/watch?v=uAMLGIlFMdI)  
+  - Enable UEFI: [https://www.youtube.com/watch?v=uAMLGIlFMdI](https://www.youtube.com/watch?v=uAMLGIlFMdI)
   - Enable Hyper-V: [https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v?tabs=powershell&pivots=windows](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v?tabs=powershell&pivots=windows)
 - **Version conflicts** - Some old versions of K-Royal create corrupt instances of MEmu. If you're switching between versions and MEmu is breaking, try deleting your existing MEmu VMs, or reinstalling MEmu entirely
 

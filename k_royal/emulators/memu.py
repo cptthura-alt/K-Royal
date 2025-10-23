@@ -109,7 +109,9 @@ class MemuScreenCapture:
             print("[!] Fatal error: vm_index is None in MemuScreenCapture.__getitem__()")
             return np.zeros((1, 1, 3), dtype=np.uint8)
 
-        while True:  # loop until a valid image is returned
+        max_retries = 3
+        last_error = None
+        for _ in range(max_retries):
             try:
                 # read screencap from vm using screencap output encoded in base64
                 shell_out = self.pmc.send_adb_command_vm(
@@ -121,8 +123,11 @@ class MemuScreenCapture:
                 image_b64 = self.image_b64_pattern.sub("", shell_out).replace("\n", "")
                 return self.open_from_b64(image_b64)
 
-            except (PyMemucError, FileNotFoundError, InvalidImageError):
+            except (PyMemucError, FileNotFoundError, InvalidImageError) as error:
+                last_error = error
                 time.sleep(0.1)
+        
+        raise last_error
 
 
 def verify_memu_installation():

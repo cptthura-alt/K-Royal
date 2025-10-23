@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+k_royal/__init__.py
+k_royal/__main__.py
+k_royal.egg-info/PKG-INFO
+k_royal.egg-info/SOURCES.txt
+k_royal.egg-info/dependency_links.txt
+k_royal.egg-info/requires.txt
+k_royal.egg-info/top_level.txt

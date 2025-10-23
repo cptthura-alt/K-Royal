@@ -26,7 +26,7 @@ class SimpleLogger:
         print(f"[Action Required] {message}")
 
 
-from pyclashbot.utils.config import load_config
+from k_royal.utils.config import load_config
 
 
 def get_emulator_controller():
@@ -40,20 +40,10 @@ def get_emulator_controller():
         logger = SimpleLogger()
 
         if emulator_name == "memu":
-            from pyclashbot.emulators.memu import MemuEmulatorController
+            from k_royal.emulators.memu import MemuEmulatorController
 
             print("Connecting to MEmu emulator...")
             controller = MemuEmulatorController(logger=logger)
-        elif emulator_name == "bluestacks":
-            from pyclashbot.emulators.bluestacks import BlueStacksEmulatorController
-
-            print("Connecting to BlueStacks emulator...")
-            controller = BlueStacksEmulatorController(logger=logger)
-        elif emulator_name == "google_play":
-            from pyclashbot.emulators.google_play import GooglePlayEmulatorController
-
-            print("Connecting to Google Play Games emulator...")
-            controller = GooglePlayEmulatorController(logger=logger)
         else:
             raise ValueError(f"Unsupported emulator: {emulator_name}")
 
@@ -84,7 +74,7 @@ def main():
 
     # 3. Create the custom RL environment
     try:
-        from pyclashbot.rl_environment.environment import ClashRoyaleEnv
+        from k_royal.rl_environment.environment import ClashRoyaleEnv
 
         env = ClashRoyaleEnv(emulator=emulator)
         print("Clash Royale RL environment created.")

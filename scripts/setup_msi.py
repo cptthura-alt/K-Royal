@@ -6,12 +6,12 @@ from cx_Freeze import Executable, setup
 ROOT_DIR = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT_DIR))
 
-PROJECT_NAME = "py-clash-bot"
-AUTHOR = "Matthew Miglio, Martin Miglio"
-DESCRIPTION = "Automated Clash Royale"
+PROJECT_NAME = "K-Royal"
+AUTHOR = "Keel Bismark"
+DESCRIPTION = "K-Royal is a cutting-edge language LLM Kelly, developed under the leadership of Keel Bismark from Bismark Studios."
 KEYWORDS = "clash of clans bot"
-COPYRIGHT = "2023 Matthew Miglio"
-ENTRY_POINT = ROOT_DIR / "pyclashbot" / "__main__.py"
+COPYRIGHT = "2023 Keel Bismark"
+ENTRY_POINT = ROOT_DIR / "k_royal" / "__main__.py"
 ICON_PATH = ROOT_DIR / "assets" / "pixel-pycb.ico"
 GUI = True
 UPGRADE_CODE = "{494bebef-6fc5-42e5-98c8-d0b2e339750e}"
@@ -22,7 +22,7 @@ try:
 except (ValueError, IndexError):
     VERSION = "v0.0.0"
 
-version_file = ROOT_DIR / "pyclashbot" / "__version__"
+version_file = ROOT_DIR / "k_royal" / "__version__"
 if not version_file.exists():
     version_file.touch()
 with version_file.open("w", encoding="utf-8") as f:
@@ -31,11 +31,11 @@ with version_file.open("w", encoding="utf-8") as f:
 
 build_exe_options = {
     "excludes": ["test", "setuptools"],
-    "packages": ["pyclashbot"],
+    "packages": ["k_royal"],
     "include_files": [
         ROOT_DIR / "assets" / "pixel-pycb.ico",
-        ROOT_DIR / "pyclashbot" / "detection" / "reference_images",
-        ROOT_DIR / "pyclashbot" / "__version__",
+        ROOT_DIR / "k_royal" / "detection" / "reference_images",
+        ROOT_DIR / "k_royal" / "__version__",
     ],
     "include_msvcr": True,
 }

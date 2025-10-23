@@ -1,6 +1,6 @@
-# Contributing to py-clash-bot
+# Contributing to K-Royal
 
-Welcome to the py-clash-bot project! We appreciate your interest in contributing. This document provides guidelines and instructions for contributing to the project.
+Welcome to the K-Royal project! We appreciate your interest in contributing. This document provides guidelines and instructions for contributing to the project.
 
 ## Table of Contents
 
@@ -25,8 +25,8 @@ Before contributing, ensure you have the following tools installed:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/pyclashbot/py-clash-bot.git
-   cd py-clash-bot
+   git clone https://github.com/keelbismark/K-Royal.git
+   cd k-royal
    ```
 
 2. **Install dependencies**
@@ -162,4 +162,4 @@ If you need help or have questions:
 3. Create a new issue with clear details
 4. Join our community discussions
 
-Thank you for contributing to py-clash-bot! 🚀
+Thank you for contributing to K-Royal! 🚀
